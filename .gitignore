@@ -1,0 +1,20 @@
+# Secrets: never publish
+.env
+.env.*
+!.env.example
+
+# Judge outputs and caches (they hold full chat text and cost money to rebuild)
+runs/
+
+# Raw source files of the real chats (the anonymised versions are in eval_set/real/)
+real_chats/
+
+# Build and editor files
+*.zip
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/

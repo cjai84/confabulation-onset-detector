@@ -1,0 +1,6 @@
+anthropic
+pydantic>=2
+python-dotenv
+pytest
+# optional, only for JUDGE_BACKEND=openai
+# openai
